@@ -1,0 +1,22 @@
+# Session and history data
+history.jsonl
+sessions/
+
+# Cache and temporary storage
+cache/
+paste-cache/
+statsig/
+shell-snapshots/
+
+# Task and session artifacts
+todos/
+backups/
+debug/
+
+# Authentication and telemetry
+mcp-needs-auth-cache.json
+telemetry/
+
+# Project-specific session data and memory
+projects/
+file-history/
